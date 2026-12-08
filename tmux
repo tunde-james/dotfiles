@@ -5,9 +5,9 @@ setw -g pane-base-index 1
 set -g renumber-windows on
 
 # Enable useful everyday behaviour.
-set -g mouse on
+#set -g mouse on
 set -g history-limit 10000
-set -g set-clipboard on
+#set -g set-clipboard on
 
 # Do not show bell, activity, or silence alerts.
 set -g visual-activity off
